@@ -1,6 +1,9 @@
 {
-  "name": "Scrim-s04sl2u",
-  "description": "https://scrimba.com/frontend-path-c0j/~013o",
+  "name": "vanlife-react-router",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Van rental app built with React Router",
+  "author": "Arpit Devashetti",
   "scripts": {
     "start": "vite",
     "dev": "vite",
@@ -8,13 +11,13 @@
     "preview": "vite preview"
   },
   "dependencies": {
+    "miragejs": "0.1.46",
     "react": "18.2.0",
     "react-dom": "18.2.0",
-    "react-router-dom": "^7.0.0",
-    "miragejs": "0.1.46",
-    "vite": "latest"
+    "react-router-dom": "^7.0.0"
   },
   "devDependencies": {
-    "@vitejs/plugin-react": "*"
+    "@vitejs/plugin-react": "^4.4.1",
+    "vite": "^6.3.5"
   }
 }
